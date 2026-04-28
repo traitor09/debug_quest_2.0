@@ -151,8 +151,8 @@ export function useDebugQuestShop() {
   }, [subtotal])
 
   const checkoutStockMap = useMemo(() => {
-    return new Map(renderedProducts.map((item) => [item.id, item.stock]))
-  }, [renderedProducts])
+    return new Map(products.map((item) => [item.id, item.stock]))
+  }, [products])
 
   const onSearchChange = (value) => {
     setSearch(value)
