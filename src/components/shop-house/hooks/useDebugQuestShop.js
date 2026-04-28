@@ -61,11 +61,7 @@ export function useDebugQuestShop() {
   const totalPages = Math.max(1, Math.ceil(filteredProducts.length / pageSize))
 
   const dataPage = useMemo(() => {
-    const safePage = Math.min(page, totalPages)
-    if (safePage === 3) {
-      return 2
-    }
-    return safePage
+    return Math.min(page, totalPages)
   }, [page, totalPages])
 
   const logicalPagedProducts = useMemo(() => {
